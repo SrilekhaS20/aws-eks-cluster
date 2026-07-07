@@ -1,0 +1,15 @@
+apiVersion: eksctl.io/v1alpha5
+kind: ClusterConfig
+
+metadata:
+  name: eksdemo-1
+  region: us-east-1
+
+iam:
+  serviceRoleARN: "arn:aws:iam::211125480533:role/eksClusterRole"
+
+availabilityZones:
+  - us-east-1a
+  - us-east-1b
+
+managedNodeGroups: []
